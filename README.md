@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Aditya Jangam
 
-<!--
-**adijangam14/adijangam14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BBA (Computer Applications) graduate looking for an entry-level technology role**
 
-Here are some ideas to get you started:
+I have a foundation in programming, databases, IT systems and networking. I work in Windows and Linux environments, and I enjoy finding the root cause of a problem and documenting the fix.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+| Area | Skills |
+|---|---|
+| Programming and web | Python, C++, SQL, HTML, CSS |
+| Operating systems | Windows, Linux |
+| Databases | Oracle SQL, DBMS fundamentals, query writing |
+| IT and networking | IT hardware and networking, TCP/IP basics, cyber security fundamentals |
+| Problem solving | Troubleshooting, root-cause analysis, documentation |
+
+## Featured project
+
+### Windows Server Home Lab (VirtualBox)
+
+- Installed Windows Server 2022 and a Windows 11 client on an isolated virtual network
+- Set up an Active Directory domain with organizational units, users and security groups
+- Configured DNS zones and a DHCP scope with reservations
+- Verified the setup with `nslookup`, `ipconfig /all` and `ping`
+- Practised password resets, account unlocks and Group Policy, with ticket-style notes
+
+## Certifications and training
+
+- Oracle Database SQL Certified Specialist (Oracle)
+- KLiC Certificate in Cyber Security (MKCL)
+- KLiC Certificate in IT Hardware and Networking (MKCL)
+- MS-CIT (MKCL)
+- DBMS and Networking (Technical Training Institute of PBMA)
+
+## Education
+
+BBA (Computer Applications), Brihan Maharashtra College of Commerce, Pune (Savitribai Phule Pune University)
+
+## Contact
+
+- Email: [adityajangam93@gmail.com](mailto:adityajangam93@gmail.com)
+- Location: Maharashtra, India
+- Languages: English, Hindi, Marathi
